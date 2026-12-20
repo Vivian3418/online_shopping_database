@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Obsidian
+.obsidian/
+.trash/
+
+# Environment variables
+.env
+.env.*
+
+# Temporary files
+*.tmp
+*.log
