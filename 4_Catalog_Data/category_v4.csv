@@ -1,0 +1,39 @@
+"category_id","parent_category_id","category_name","description","category_status"
+2001,,"Electronics","Department for electronics products.",1
+2002,,"Computers","Department for computers products.",1
+2003,,"Home & Kitchen","Department for home & kitchen products.",1
+2004,,"Clothing","Department for clothing products.",1
+2005,,"Beauty & Personal Care","Department for beauty & personal care products.",1
+2006,,"Grocery","Department for grocery products.",1
+2007,,"Sports & Outdoors","Department for sports & outdoors products.",1
+2008,,"Books","Department for books products.",1
+2009,,"Office Products","Department for office products products.",1
+2010,,"Pet Supplies","Department for pet supplies products.",1
+2011,,"Toys & Games","Department for toys & games products.",1
+1001,2001,"Headphones","Wired and wireless personal audio devices.",1
+1002,2001,"Chargers & Cables","Power adapters, charging cables and portable batteries.",1
+1003,2002,"Accessories","Computer peripherals and desktop accessories.",1
+1004,2002,"Storage","Portable and internal digital storage products.",1
+1005,2003,"Cookware","Pots, pans and cooking utensils.",1
+1006,2003,"Food Storage","Containers and accessories for organizing food.",1
+1007,2003,"Bedding","Bed linens and sleep accessories.",1
+1008,2003,"Cleaning","Household cleaning tools and organization supplies.",1
+1009,2004,"Women","Everyday apparel and basic clothing for women.",1
+1010,2004,"Men","Everyday apparel and basic clothing for men.",1
+1011,2004,"Shoes & Accessories","Footwear, bags and fashion accessories.",1
+1012,2005,"Skin Care","Daily skin cleansing and moisturizing products.",1
+1013,2005,"Hair Care","Hair washing, styling and grooming accessories.",1
+1014,2006,"Pantry","Shelf-stable pantry staples and packaged foods.",1
+1015,2006,"Coffee & Tea","Coffee, tea and pantry beverages.",1
+1016,2007,"Fitness","Home exercise and fitness accessories.",1
+1017,2007,"Camping","Outdoor recreation and camping equipment.",1
+1018,2008,"Fiction","Fiction books identified by original mock titles.",1
+1019,2008,"Education","Study guides and general educational print materials.",1
+1020,2009,"Stationery","Writing supplies and paper products.",1
+1021,2009,"Desk Organization","Workspace filing and organization supplies.",1
+1022,2010,"Dogs","Everyday accessories and care items for dogs.",1
+1023,2010,"Cats","Everyday accessories and care items for cats.",1
+1024,2011,"Puzzles & Games","Puzzles and tabletop games for leisure.",1
+3001,1001,"Wireless Headphones","Wireless personal audio products.",1
+3002,1001,"Wired Headphones","Wired personal audio products.",1
+3003,1001,"General Headphones","Headphones with unspecified connection type.",1
